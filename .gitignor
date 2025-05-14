@@ -1,0 +1,17 @@
+# Django
+*.pyc
+__pycache__/
+*.sqlite3
+
+# Environnement virtuel
+venv/
+env/
+
+# IDE et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Fichiers secrets
+.env
