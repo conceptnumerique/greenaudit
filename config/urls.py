@@ -1,5 +1,5 @@
 """
-URL configuration for greenweb project.
+URL configuration for config project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/5.2/topics/http/urls/
@@ -16,7 +16,12 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from landing import views as landing_views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('', landing_views.home, name='home'),
+    path('about/', landing_views.about, name='about'),
+    path('services/', landing_views.services, name='services'),
+    path('contact/', landing_views.contact, name='contact'),
 ]

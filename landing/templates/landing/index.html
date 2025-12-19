@@ -1,0 +1,195 @@
+{% extends "landing/base.html" %} {% load static %} {% block title %} Accueil -
+Green Audit {%endblock %} {% block content %}
+
+<!-- =========================================================
+     HERO SECTION
+========================================================= -->
+<section class="hero" id="hero">
+  <div class="parallax"></div>
+
+  <div class="container hero-content" data-aos="fade-up">
+    <h1>
+      Créons Ensemble Votre
+      <span class="gradient-text">Transformation Digitale</span>
+    </h1>
+    <p>
+      Développement Web, Cybersécurité, Cloud, Réseaux & Solutions IT
+      professionnelles pour entreprises modernes.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#contact" class="btn-primary">Démarrer un projet</a>
+      <a href="#services" class="btn-secondary">Nos services</a>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SERVICES
+========================================================= -->
+<section id="services" class="services-section">
+  <div class="container">
+    <h2 class="section-title" data-aos="fade-up">Services Premium</h2>
+    <p class="section-subtitle" data-aos="fade-up">
+      Nous combinons innovation, sécurité et performance.
+    </p>
+
+    <div class="services-grid">
+      <div class="service-card" data-aos="fade-right">
+        <i class="fa-solid fa-laptop-code"></i>
+        <h3>Développement Web</h3>
+        <p>
+          Sites vitrines, e-commerce, plateformes custom et applications
+          modernes full-stack.
+        </p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h3>Cybersécurité</h3>
+        <p>
+          Tests d'intrusion, sécurité réseau, durcissement de serveurs,
+          surveillance 24/7.
+        </p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up">
+        <i class="fa-solid fa-chart-line"></i>
+        <h3>Consulting & Audit</h3>
+        <p>
+          Analyse IT, optimisation des processus, accompagnement digital
+          complet.
+        </p>
+      </div>
+
+      <div class="service-card" data-aos="fade-left">
+        <i class="fa-solid fa-mobile-screen"></i>
+        <h3>Applications Mobiles</h3>
+        <p>Apps Android / iOS, design UX premium, connectées API & cloud.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     PORTFOLIO
+========================================================= -->
+<section id="portfolio" class="portfolio-section">
+  <div class="container">
+    <h2 class="section-title" data-aos="fade-up">Nos Réalisations</h2>
+    <p class="section-subtitle" data-aos="fade-up">
+      Quelques projets réalisés pour nos clients.
+    </p>
+
+    <div class="portfolio-grid">
+      <!-- CARD 1 -->
+      <div class="portfolio-item" data-aos="zoom-in">
+        <img data-src="assets/project1.webp" alt="Projet Web" class="lazy" />
+        <div class="overlay">
+          <h3>Plateforme Web Moderne</h3>
+          <p>Interface rapide, responsive & optimisée SEO.</p>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="100">
+        <img
+          data-src="assets/project2.webp"
+          alt="Application Mobile"
+          class="lazy"
+        />
+        <div class="overlay">
+          <h3>Application Mobile</h3>
+          <p>Design fluide, API cloud & expérience utilisateur.</p>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="200">
+        <img
+          data-src="assets/project3.webp"
+          alt="Tableau de bord"
+          class="lazy"
+        />
+        <div class="overlay">
+          <h3>Dashboard Analytics</h3>
+          <p>Data visualisation, sécurité & performances.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     STATS - KPI
+========================================================= -->
+<section id="stats" class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat" data-aos="fade-up">
+        <h3>20+</h3>
+        <p>Projets complétés</p>
+      </div>
+
+      <div class="stat" data-aos="fade-up" data-aos-delay="150">
+        <h3>98%</h3>
+        <p>Clients satisfaits</p>
+      </div>
+
+      <div class="stat" data-aos="fade-up" data-aos-delay="300">
+        <h3>6+</h3>
+        <p>Années d'expérience</p>
+      </div>
+
+      <div class="stat" data-aos="fade-up" data-aos-delay="450">
+        <h3>24/7</h3>
+        <p>Support disponible</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CONTACT
+========================================================= -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <h2 class="section-title" data-aos="fade-up">Contactez-nous</h2>
+
+    <form id="contactForm" data-aos="fade-up">
+      <div class="form-group">
+        <input type="text" name="name" placeholder="Votre nom" required />
+      </div>
+
+      <div class="form-group">
+        <input type="email" name="email" placeholder="Votre email" required />
+      </div>
+
+      <div class="form-group">
+        <textarea
+          name="message"
+          placeholder="Votre message"
+          required
+        ></textarea>
+      </div>
+
+      <button class="btn-primary" type="submit">Envoyer</button>
+      <p class="form-message"></p>
+    </form>
+  </div>
+</section>
+
+<!-- =========================================================
+     NEWSLETTER
+========================================================= -->
+<section class="newsletter">
+  <div class="container" data-aos="fade-up">
+    <h3>Rejoignez notre Newsletter</h3>
+    <form>
+      <input type="email" placeholder="Votre email" />
+      <button type="submit" class="btn-primary">S'inscrire</button>
+    </form>
+  </div>
+</section>
+
+{% endblock %}

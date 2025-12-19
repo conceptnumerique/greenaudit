@@ -1,0 +1,108 @@
+{% extends "landing/base.html" %} {% load static %} {% block title %} Services -
+Green Audit {%endblock %} {% block content %}
+<section class="page-intro">
+  <h2>Nos Services</h2>
+  <p>
+    Une gamme complete de solutions pour votre transition vers la durabilite.
+  </p>
+</section>
+
+<section class="services-grid">
+  <div class="service-card">
+    <h3>Audit Environnemental</h3>
+    <p>
+      Evaluation complete de votre impact environnemental. Nous analysons vos
+      processus, consommations energetiques, gestion des dechets et conformite
+      legale.
+    </p>
+    <ul>
+      <li>Audit complet (ISO 14001)</li>
+      <li>Audit carbone</li>
+      <li>Audit hydrique</li>
+      <li>Conformite reglementaire</li>
+    </ul>
+  </div>
+
+  <div class="service-card">
+    <h3>Conseil Strategique</h3>
+    <p>
+      Developpement de strategies durables alignees avec vos objectifs
+      commerciaux. Nous creeons des feuilles de route personnalisees pour votre
+      entreprise.
+    </p>
+    <ul>
+      <li>Definition de strategies RSE</li>
+      <li>Fixation d'objectifs durables</li>
+      <li>Plan d'action operationnel</li>
+      <li>Suivi et reporting</li>
+    </ul>
+  </div>
+
+  <div class="service-card">
+    <h3>Formation et Sensibilisation</h3>
+    <p>
+      Renforcer la culture de durabilite au sein de votre organisation. Nos
+      formations engagent et motivent vos equipes a agir.
+    </p>
+    <ul>
+      <li>Formations RSE sur-mesure</li>
+      <li>Ateliers de sensibilisation</li>
+      <li>Coaching executif</li>
+      <li>Webinaires et conferences</li>
+    </ul>
+  </div>
+
+  <div class="service-card">
+    <h3>Certifications</h3>
+    <p>
+      Obtenir les certifications reconnues mondialement pour valider votre
+      engagement envers la durabilite et renforcer la confiance de vos
+      stakeholders.
+    </p>
+    <ul>
+      <li>ISO 14001 (Environnement)</li>
+      <li>ISO 50001 (Energie)</li>
+      <li>B Corp Certification</li>
+      <li>Normes sector-specifiques</li>
+    </ul>
+  </div>
+
+  <div class="service-card">
+    <h3>Reporting et Communication</h3>
+    <p>
+      Communiquez votre engagement durable de maniere credible et transparente.
+      Nous vous aidons a raconter votre histoire.
+    </p>
+    <ul>
+      <li>Rapports de durabilite</li>
+      <li>Bilan GES</li>
+      <li>Rapports integres</li>
+      <li>Communication RSE</li>
+    </ul>
+  </div>
+
+  <div class="service-card">
+    <h3>Transition Energetique</h3>
+    <p>
+      Reduisez votre empreinte carbone et vos couts energetiques. Nous guidons
+      votre transition vers les energies renouvelables.
+    </p>
+    <ul>
+      <li>Audit energetique</li>
+      <li>Strategie decarbonation</li>
+      <li>Efficacite energetique</li>
+      <li>Energies renouvelables</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Interesse par l'un de nos services ?</h2>
+  <p>
+    Contactez-nous pour discuter de vos besoins specifiques et obtenir un devis
+    personnalise.
+  </p>
+  <a href="{% url 'contact' %}" class="btn btn-accent">Demander un Devis</a>
+</section>
+
+{% endblock %}

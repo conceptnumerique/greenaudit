@@ -1,0 +1,76 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>
+      {% block title %}Travel Agency — Immigrez en 2 mois{% endblock %}
+    </title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}" />
+    <meta
+      name="description"
+      content="Agence digitale spécialisée en création de sites web, applications, cybersécurité, cloud et consulting IT. Nous accompagnons les entreprises en Afrique et à l'international."
+    />
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/favicon.png" type="image/png" />
+    <!-- Fonts + Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <!-- AOS Animations -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+    />
+  </head>
+  <body>
+    <!-- =========================================================
+     HEADER
+========================================================= -->
+    <header>
+      <div class="container header-inner">
+        <div class="logo" style="padding-left: 30px">
+          Concepts<span>Numérique.</span>
+        </div>
+        <nav class="nav">
+          <ul>
+            <li><a href="{% url 'home' %}">Accueil</a></li>
+            <li><a href="{% url 'services' %}">Nos services</a></li>
+            <li><a href="{% url 'about' %}">Qui sommes nous ?</a></li>
+            <li><a href="{% url 'contact' %}">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="themeToggle" aria-label="Changer le thème">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- =========================================================
+     Main
+========================================================= -->
+
+    <main>{% block content %}{% endblock %}</main>
+
+    <!-- =========================================================
+     FOOTER
+========================================================= -->
+    <footer>
+      <div class="container">
+        <p>© 2025 Conceptnumérique Agency — Tous droits réservés.</p>
+        <div class="social">
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </div>
+    </footer>
+    <!-- AOS JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <!-- Premium JS -->
+    <script src="{% static 'js/scripts.js' %}"></script>
+  </body>
+</html>

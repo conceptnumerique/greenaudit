@@ -1,0 +1,95 @@
+{% extends "landing/base.html" %} {% load static %} {% block title %} Contact -
+Green Audit {%endblock %} {% block content %}
+<section class="page-intro">
+  <h2>Contactez-Nous</h2>
+  <p>
+    Nous sommes la pour repondre a vos questions et explorer ensemble les
+    meilleures solutions.
+  </p>
+</section>
+
+<section class="contact-section">
+  <div class="contact-info">
+    <h3>Informations de Contact</h3>
+    <div class="info-item">
+      <h4>Adresse</h4>
+      <p>Green Audit<br />123 rue de la Durabilite<br />75000 Paris, France</p>
+    </div>
+    <div class="info-item">
+      <h4>Telephone</h4>
+      <p><a href="tel:+33123456789">+33 (0)1 23 45 67 89</a></p>
+    </div>
+    <div class="info-item">
+      <h4>Email</h4>
+      <p>
+        <a href="mailto:contact@green-audit.com">contact@green-audit.com</a>
+      </p>
+    </div>
+    <div class="info-item">
+      <h4>Horaires</h4>
+      <p>
+        Lundi - Vendredi : 9h00 - 18h00<br />Samedi : Sur rendez-vous<br />Dimanche
+        : Ferme
+      </p>
+    </div>
+  </div>
+
+  <div class="contact-form">
+    <h3>Envoyez-Nous un Message</h3>
+    <form method="POST" action="{% url 'contact' %}">
+      {% csrf_token %}
+      <div class="form-group">
+        <label for="name">Nom Complet *</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div class="form-group">
+        <label for="company">Entreprise</label>
+        <input type="text" id="company" name="company" />
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Telephone</label>
+        <input type="tel" id="phone" name="phone" />
+      </div>
+
+      <div class="form-group">
+        <label for="service">Service d'Interet</label>
+        <select id="service" name="service">
+          <option value="">-- Selectionner --</option>
+          <option value="audit">Audit Environnemental</option>
+          <option value="conseil">Conseil Strategique</option>
+          <option value="formation">Formation et Sensibilisation</option>
+          <option value="certifications">Certifications</option>
+          <option value="reporting">Reporting et Communication</option>
+          <option value="energie">Transition Energetique</option>
+          <option value="autre">Autre</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message *</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Envoyer le Message</button>
+    </form>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Besoin d'une premiere consultation ?</h2>
+  <p>
+    Nos consultants sont a votre disposition pour discuter de votre projet de
+    developpement durable.
+  </p>
+  <a href="mailto:contact@green-audit.com" class="btn btn-accent"
+    >Demander une Consultation</a
+  >
+</section>
+{% endblock %}
